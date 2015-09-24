@@ -18,6 +18,8 @@ Just some links i liked.
 
 ### [functional-programming](https://github.com/caiorss/Functional-Programming)
 
+### [What I Wish I Knew When Learning Haskell](http://dev.stephendiehl.com/hask/)
+
 # [Awesome Python](https://github.com/vinta/awesome-python)
 
 ## [Engineering Blogs](https://github.com/kilimchoi/engineering-blogs)
