@@ -20,6 +20,8 @@ Just some links i liked.
 
 ### [What I Wish I Knew When Learning Haskell](http://dev.stephendiehl.com/hask/)
 
+### [SICP Distilled](http://www.sicpdistilled.com/)
+
 # [Awesome Python](https://github.com/vinta/awesome-python)
 
 ## [Engineering Blogs](https://github.com/kilimchoi/engineering-blogs)
