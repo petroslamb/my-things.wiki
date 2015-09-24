@@ -2,13 +2,11 @@
 
 Just some links i liked.
 
+# Reading List
 
 # [Linux workstation security checklist](https://github.com/lfit/itpol/blob/master/linux-workstation-security.md)
 
 # [Hidden features of Python](http://stackoverflow.com/questions/101268/hidden-features-of-python?lq=1)
-
-
-#### [pdbpp](https://pypi.python.org/pypi/pdbpp/)
 
 # [Scrum Training Series](http://scrumtrainingseries.com/)
 
@@ -25,3 +23,10 @@ Just some links i liked.
 # [Awesome Python](https://github.com/vinta/awesome-python)
 
 ## [Engineering Blogs](https://github.com/kilimchoi/engineering-blogs)
+
+
+# Tools
+
+### [pdbpp](https://pypi.python.org/pypi/pdbpp/) and [ipdb](https://github.com/gotcha/ipdb)
+
+## [Vim-SPF-13](https://github.com/spf13/spf13-vim)
