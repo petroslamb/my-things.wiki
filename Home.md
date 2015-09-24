@@ -4,7 +4,9 @@ Just some links i liked.
 
 # Reading List
 
-# [Linux workstation security checklist](https://github.com/lfit/itpol/blob/master/linux-workstation-security.md)
+##[Papers we love](https://github.com/papers-we-love/papers-we-love)
+
+#### [Linux workstation security checklist](https://github.com/lfit/itpol/blob/master/linux-workstation-security.md)
 
 # [Hidden features of Python](http://stackoverflow.com/questions/101268/hidden-features-of-python?lq=1)
 
