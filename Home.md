@@ -1,6 +1,6 @@
-# Welcome to the my-things wiki!
+# Welcome to my wiki!
 
-Just some links i liked.
+Some links I like.
 
 # Reading List
 
@@ -30,11 +30,15 @@ Just some links i liked.
 
 ## [Hidden features of Python](http://stackoverflow.com/questions/101268/hidden-features-of-python?lq=1)
 
+## exotic libs
+
 ## [toolz](https://github.com/pytoolz/toolz)
 
 ## [pymonad](https://pypi.python.org/pypi/PyMonad/)
 
 ## [macropy](https://github.com/lihaoyi/macropy)
+
+## [ply](https://github.com/dabeaz/ply)
 
 # Tools
 
