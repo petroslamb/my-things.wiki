@@ -45,3 +45,7 @@ Some links I like.
 ### [pdbpp](https://pypi.python.org/pypi/pdbpp/) and [ipdb](https://github.com/gotcha/ipdb)
 
 ## [Vim-SPF-13](https://github.com/spf13/spf13-vim)
+
+## [i3 window manager](https://i3wm.org/)
+
+## [Pentadactyl](http://5digits.org/pentadactyl/)
