@@ -32,13 +32,13 @@ Some links I like.
 
 ### Exotic Libs
 
-## [toolz](https://github.com/pytoolz/toolz)
+### [toolz](https://github.com/pytoolz/toolz)
 
-## [pymonad](https://pypi.python.org/pypi/PyMonad/)
+### [pymonad](https://pypi.python.org/pypi/PyMonad/)
 
-## [macropy](https://github.com/lihaoyi/macropy)
+### [macropy](https://github.com/lihaoyi/macropy)
 
-## [ply](https://github.com/dabeaz/ply)
+### [ply](https://github.com/dabeaz/ply)
 
 # Tools
 
