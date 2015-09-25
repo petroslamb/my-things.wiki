@@ -8,8 +8,6 @@ Just some links i liked.
 
 #### [Linux workstation security checklist](https://github.com/lfit/itpol/blob/master/linux-workstation-security.md)
 
-# [Hidden features of Python](http://stackoverflow.com/questions/101268/hidden-features-of-python?lq=1)
-
 # [Scrum Training Series](http://scrumtrainingseries.com/)
 
 # [Scrum Reference Card](http://scrumreferencecard.com/ScrumReferenceCard.pdf)
@@ -22,10 +20,21 @@ Just some links i liked.
 
 ### [SICP Distilled](http://www.sicpdistilled.com/)
 
-# [Awesome Python](https://github.com/vinta/awesome-python)
+
 
 ## [Engineering Blogs](https://github.com/kilimchoi/engineering-blogs)
 
+# Python
+
+## [Awesome Python](https://github.com/vinta/awesome-python)
+
+## [Hidden features of Python](http://stackoverflow.com/questions/101268/hidden-features-of-python?lq=1)
+
+## [toolz](https://github.com/pytoolz/toolz)
+
+## [pymonad](https://pypi.python.org/pypi/PyMonad/)
+
+## [macropy](https://github.com/lihaoyi/macropy)
 
 # Tools
 
