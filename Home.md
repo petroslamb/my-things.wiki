@@ -4,6 +4,8 @@ Some links I like.
 
 # Reading List
 
+###[Vim Tips](https://danielmiessler.com/study/vim/?fb_ref=118ef0e03ab54c0d8197214328648a68-Hackernews)
+
 ##[Papers we love](https://github.com/papers-we-love/papers-we-love)
 
 #### [Linux workstation security checklist](https://github.com/lfit/itpol/blob/master/linux-workstation-security.md)
