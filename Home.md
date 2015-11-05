@@ -51,3 +51,18 @@ Some links I like.
 ## [i3 window manager](https://i3wm.org/)
 
 ## [Pentadactyl](http://5digits.org/pentadactyl/)
+
+## Pytest interesting 
+
+### [pytest-random](https://github.com/klrmn/pytest-random)
+
+### [pytest-rerunfailures](https://github.com/gocept/pytest-rerunfailures)
+
+### [pytest-testmon](https://github.com/tarpas/pytest-testmon/blob/master/testmon%2Fpytest_testmon.py)
+
+### [pytest-benchmark](https://github.com/ionelmc/pytest-benchmark)
+
+### [pytest-bdd](https://github.com/pytest-dev/pytest-bdd)
+
+### [pytest-cagoule](https://github.com/davidszotten/pytest-cagoule)
+
